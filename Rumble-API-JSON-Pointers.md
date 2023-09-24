@@ -180,3 +180,60 @@ Returns string.
 
 Returns date.
 * Livestreams Chat Recent Messages First Created On: `/livestreams/0/chat/recent_messages/0/created_on`
+
+### Livestreams Chat Latest Rant
+
+Returns object.
+* Livestreams Chat Latest Rant: `/livestreams/0/chat/latest_rant`
+
+Returns string.
+* Livestreams Chat Latest Rant Username: `/livestreams/0/chat/latest_rant/username`
+
+Returns object.
+* Livestreams Chat Latest Rant Badges: `/livestreams/0/chat/latest_rant/badges`
+
+Returns string.
+* Livestreams Chat Latest Rant Text: `/livestreams/0/chat/latest_rant/text`
+
+Returns date.
+* Livestreams Chat Latest Rant Created On: `/livestreams/0/chat/latest_rant/created_on`
+
+Returns date.
+* Livestreams Chat Latest Rant Expires On: `/livestreams/0/chat/latest_rant/expires_on`
+
+Returns integers.
+* Livestreams Chat Latest Rant Amount Cents: `/livestreams/0/chat/latest_rant/amount_cents`
+
+Returns integers.
+* Livestreams Chat Latest Rant Amount Dollars: `/livestreams/0/chat/latest_rant/amount_dollars`
+
+### Livestreams Chat Recent Rants
+
+Returns object.
+* Livestreams Chat Recent Rants: `/livestreams/0/chat/recent_rants`
+
+### Livestreams Chat Recent Rants First
+
+Returns object.
+* Livestreams Chat Recent Rants First: `/livestreams/0/chat/recent_rants/0`
+
+Returns string.
+* Livestreams Chat Recent Rants First Username: `/livestreams/0/chat/recent_rants/0/username`
+
+Returns object.
+* Livestreams Chat Recent Rants First Badges: `/livestreams/0/chat/recent_rants/0/badges`
+
+Returns string.
+* Livestreams Chat Recent Rants First Text: `/livestreams/0/chat/recent_rants/0/text`
+
+Returns date.
+* Livestreams Chat Recent Rants First Created On: `/livestreams/0/chat/recent_rants/0/created_on`
+
+Returns date.
+* Livestreams Chat Recent Rants First Expired On: `/livestreams/0/chat/recent_rants/0/expired_on`
+
+Returns integers.
+* Livestreams Chat Recent Rants Amount Cents: `/livestreams/0/chat/recent_rants/0/amount_cents`
+
+Returns integers.
+* Livestreams Chat Recent Rants Amount Dollars: `/livestreams/0/chat/recent_rants/0/amount_dollars`
