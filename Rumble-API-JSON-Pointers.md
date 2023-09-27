@@ -139,6 +139,10 @@ Returns integers.
 Returns integers.
 * Livestreams Dislikes: `/livestreams/0/dislikes`
 
+### Livestreams Watching Now
+Returns integers.
+* Livestreams Watching Now: `/livestreams/0/watching_now`
+
 ### Livestreams Chat
 Returns object.
 * Livestreams Chat: `/livestreams/0/chat`
