@@ -16,6 +16,8 @@ Steps to use this:
 
 ![image](https://github.com/GlobalGamer2015/RUM-Bot/assets/19220996/955754d7-fcc2-40d8-a912-a2730428b5a1)
 
+![image](https://github.com/GlobalGamer2015/RUM-Bot/assets/19220996/b8c7c3e2-b7ba-4d45-8767-e421d2561647)
+
 9. Click Close.
 10. Right click on 'Browser' source and click Properties.
 11. Paste in URL Text Area your Popout Stream Chat URL - **You will need to do this each stream**
