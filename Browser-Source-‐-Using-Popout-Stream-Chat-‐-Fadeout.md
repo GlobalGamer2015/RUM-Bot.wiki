@@ -1,6 +1,6 @@
 Original code found here: [WhatUpIan](https://whatupian.locals.com/post/2664695/how-to-add-rumble-chat-to-your-live-stream-updated-3-17-23)
 
-With this version, you can use your Popout Stream Chat URL in browser source and it fadeout after 5 seconds.
+With this version, you can use your Popout Stream Chat URL in browser source and it will fadeout after 5 seconds.
 
 Steps to use this:
 1. Open OBS.
