@@ -13,6 +13,9 @@ Steps to use this:
 - Chroma Key - Removes quicker with no temporary green background.
 7. Click on Select Color.
 8. Paste "#008000" into HTML text area.
+
+![image](https://github.com/GlobalGamer2015/RUM-Bot/assets/19220996/955754d7-fcc2-40d8-a912-a2730428b5a1)
+
 9. Click Close.
 10. Right click on 'Browser' source and click Properties.
 11. Paste in URL Text Area your Popout Stream Chat URL - **You will need to do this each stream**
