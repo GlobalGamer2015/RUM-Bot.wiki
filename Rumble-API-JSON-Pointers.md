@@ -12,9 +12,17 @@ Returns string.
 Returns string.
 * User ID: `/user_id`
 
+### Username
+Returns string.
+* Username: `/username`
+
 ### Channel ID
 Returns integers.
 * Channel ID: `/channel_id`
+
+### Channel Name
+Returns string.
+* Channel Name: `/channel_name`
 
 ### Since
 Returns null.
@@ -43,6 +51,9 @@ Returns object
 Returns string.
 * Latest Follower Username: `/followers/latest_follower/username`
 
+Returns string.
+* Latest Follower Profile Pic URL: `/followers/latest_follower/profile_pic_url`
+
 Returns date.
 * Latest Follower Followed On: `/followers/latest_follower/followed_on`
 
@@ -59,6 +70,9 @@ Returns object.
 
 Returns string.
 * Recent Follows First Username: `/followers/recent_followers/0/username`
+
+Returns string.
+* Recent Follows First Profile Pic URL: `/followers/recent_followers/0/profile_pic_url`
 
 Returns date.
 * Recent Follows First Followed On: `/followers/recent_followers/0/followed_on`
@@ -77,6 +91,9 @@ Returns object.
 
 Returns string.
 * Latest Subscriber Username: `/subscribers/latest_subscriber/username`
+
+Returns string.
+* Latest Subscriber Profile Pic URL: `/subscribers/latest_subscriber/profile_pic_url`
 
 Returns integers.
 * Latest Subscriber Amount Cents: `/subscribers/latest_subscriber/amount_cents`
@@ -97,6 +114,9 @@ Returns object.
 
 Returns string.
 * Recent Subscriber First Username: `/subscribers/recent_subscribers/0/username`
+
+Returns string.
+* Recent Subscriber First Profile Pic URL: `/subscribers/recent_subscribers/0/profile_pic_url`
 
 Returns integers.
 * Recent Subscriber First Amount Cents: `/subscribers/recent_subscribers/0/amount_cents`
@@ -126,6 +146,26 @@ Returns date.
 ### Livestreams Is Live
 Returns boolean.
 * Livestreams Is Live: `/livestreams/0/is_live`
+
+### Livestreams Visibility
+Returns string.
+* Livestream Visibility: `/livestreams/0/visibility`
+
+### Livestreams Categories
+Returns object.
+* Livestreams Categories: `/livestreams/0/categories`
+
+### Livestreams Categories Primary
+Returns string.
+* Livestreams Categories Primary: `/livestreams/0/categories/primary`
+
+### Livestreams Categories Secondary
+Returns string.
+* Livestreams Categories Secondary: `/livestreams/0/categories/secondary`
+
+### Livestreams Server URL
+Returns string.
+* Livestreams Server URL: `/livestreams/0/server_url`
 
 ### Livestreams Stream Key
 Returns string.
